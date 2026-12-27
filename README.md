@@ -43,7 +43,25 @@ The source code and resources are organized by the corresponding chapters in the
 </details>
 
 ### Chapter 4: Message Passing Interface (MPI)
-*(Coming soon / Тук ще бъдат добавени примерите от Глава 4)*
+
+| Book Reference | File Name | Description |
+| :--- | :--- | :--- |
+| Code 4.1 | [`code_4.1.c`](chapter-04-mpi/code_4.1.c) | Task distribution by process rank (SPMD model in MPI) |
+| Code 4.2 | [`code_4.2.c`](chapter-04-mpi/code_4.2.c) | Parallel array processing via data partitioning by rank in MPI |
+| Code 4.3 | [`code_4.3.c`](chapter-04-mpi/code_4.3.c) | Dynamic task distribution using the Master-Worker strategy |
+
+<details>
+<summary><b>Описание на български (Глава 4. Message Passing Interface (MPI))</b></summary>
+<br>
+
+| Код в книгата | Име на файла | Описание |
+| :--- | :--- | :--- |
+| Програмен код 4.1 | [`code_4.1.c`](chapter-04-mpi/code_4.1.c) | Разпределяне на задачи според ранга на процеса (SPMD модел в MPI) |
+| Програмен код 4.2 | [`code_4.2.c`](chapter-04-mpi/code_4.2.c) | Паралелна обработка на масив чрез разделяне на данните по ранг в MPI |
+| Програмен код 4.3 | [`code_4.3.c`](chapter-04-mpi/code_4.3.c) | Динамично разпределяне на задачи чрез стратегията Master-Worker |
+
+</details>
+
 
 ### Chapter 5: Compute Unified Device Architecture (CUDA)
 *(Coming soon / Тук ще бъдат добавени примерите от Глава 5)*
