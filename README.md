@@ -2,7 +2,7 @@
 ### An Introduction with Examples from Discrete Mathematics
 *(Or What We Can Expect from Parallel Algorithms)*
 
-**Authors:** Iliya Bouyukliev, Mariya Pashinska-Gadzheva, Dusan Bikov
+**Authors:** Iliya Bouyukliev, Mariya Pashinska-Gadzheva, Dushan Bikov
 
 > **Original Title (Bulgarian):** *Практическо паралелно програмирање на C/C++: Въведение с примери от дискретната математика (или какво можем да очакваме от паралелните алгоритми)*  
 > **Автори:** Илия Буюклиев, Мария Пашинска-Гаджева, Душан Биков
