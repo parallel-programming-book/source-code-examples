@@ -92,7 +92,7 @@ If you use the code or concepts from this book in your research or coursework, p
 
 ```bibtex
 @book{bouyukliev_parallel_cpp,
-  author    = {Bouyukliev, Iliya and Pashinska-Gadzheva, Mariya and Bikov, Dusan},
+  author    = {Bouyukliev, Iliya and Pashinska-Gadzheva, Mariya and Bikov, Dushan},
   title     = {Practical Parallel Programming in C/C++: An Introduction with Examples from Discrete Mathematics},
   year      = {2026}
 }
