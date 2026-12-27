@@ -19,7 +19,8 @@ The source code and resources are organized by the corresponding chapters in the
 * `chapter-04-mpi/` – **Chapter 4:** Message Passing Interface (MPI) *(Глава 4. Message Passing Interface (MPI))*
 * `chapter-05-cuda/` – **Chapter 5:** Compute Unified Device Architecture (CUDA) *(Глава 5. Compute Unified Device Architecture (CUDA))*
 * `resources/` – Input datasets, auxiliary files, and supplementary materials
----
+
+
 ## Code Examples
 
 ### Chapter 3: OpenMP – Shared Memory Parallelism
@@ -41,7 +42,9 @@ The source code and resources are organized by the corresponding chapters in the
 | Програмен код 3.3 | [`code_3.3.c`](chapter-03-openmp/code_3.3.c) | Управление на обхвата на променливите |
 
 </details>
+
 ---
+
 ### Chapter 4: Message Passing Interface (MPI)
 
 | Book Reference | File Name | Description |
@@ -61,6 +64,7 @@ The source code and resources are organized by the corresponding chapters in the
 | Програмен код 4.3 | [`code_4.3.c`](chapter-04-mpi/code_4.3.c) | Динамично разпределяне на задачи чрез стратегията Master-Worker |
 
 </details>
+
 ---
 
 ### Chapter 5: Compute Unified Device Architecture (CUDA)
