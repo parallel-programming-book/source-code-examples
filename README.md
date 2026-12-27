@@ -19,7 +19,7 @@ The source code and resources are organized by the corresponding chapters in the
 * `chapter-04-mpi/` – **Chapter 4:** Message Passing Interface (MPI) *(Глава 4. Message Passing Interface (MPI))*
 * `chapter-05-cuda/` – **Chapter 5:** Compute Unified Device Architecture (CUDA) *(Глава 5. Compute Unified Device Architecture (CUDA))*
 * `resources/` – Input datasets, auxiliary files, and supplementary materials
-
+---
 ## Code Examples
 
 ### Chapter 3: OpenMP – Shared Memory Parallelism
@@ -41,7 +41,7 @@ The source code and resources are organized by the corresponding chapters in the
 | Програмен код 3.3 | [`code_3.3.c`](chapter-03-openmp/code_3.3.c) | Управление на обхвата на променливите |
 
 </details>
-
+---
 ### Chapter 4: Message Passing Interface (MPI)
 
 | Book Reference | File Name | Description |
@@ -61,10 +61,37 @@ The source code and resources are organized by the corresponding chapters in the
 | Програмен код 4.3 | [`code_4.3.c`](chapter-04-mpi/code_4.3.c) | Динамично разпределяне на задачи чрез стратегията Master-Worker |
 
 </details>
-
+---
 
 ### Chapter 5: Compute Unified Device Architecture (CUDA)
-*(Coming soon / Тук ще бъдат добавени примерите от Глава 5)*
+
+| Book Reference | File Name | Description |
+| :--- | :--- | :--- |
+| Code 5.1 | [`code_5.1.cu`](chapter-05-cuda/code_5.1.cu) | Global thread index calculation in CUDA |
+| Code 5.2 | [`code_5.2.cu`](chapter-05-cuda/code_5.2.cu) | Using different types of memory in CUDA |
+| Code 5.3 | [`code_5.3.cu`](chapter-05-cuda/code_5.3.cu) | Inter-block communication in CUDA |
+| Code 5.4 | [`code_5.4.cu`](chapter-05-cuda/code_5.4.cu) | Vector addition in CUDA |
+| Code 5.5 | [`code_5.5.cu`](chapter-05-cuda/code_5.5.cu) | Computation with FP16 (`__half`) in CUDA |
+| Code 5.6 | [`code_5.6.cpp`](chapter-05-cuda/code_5.6.cpp) | Computation with `int8_t` |
+| Code 5.7 | [`code_5.7.cu`](chapter-05-cuda/code_5.7.cu) | Computation with DP4A (integer dot-product) in CUDA |
+
+<details>
+<summary><b>Описание на български (Глава 5. Compute Unified Device Architecture (CUDA))</b></summary>
+<br>
+
+| Код в книгата | Име на файла | Описание |
+| :--- | :--- | :--- |
+| Програмен код 5.1 | [`code_5.1.cu`](chapter-05-cuda/code_5.1.cu) | Изчисление на глобален индекс |
+| Програмен код 5.2 | [`code_5.2.cu`](chapter-05-cuda/code_5.2.cu) | Използване на различни типове памет |
+| Програмен код 5.3 | [`code_5.3.cu`](chapter-05-cuda/code_5.3.cu) | Комуникация между блокове |
+| Програмен код 5.4 | [`code_5.4.cu`](chapter-05-cuda/code_5.4.cu) | Събиране на вектори |
+| Програмен код 5.5 | [`code_5.5.cu`](chapter-05-cuda/code_5.5.cu) | Изчисление с FP16 (`__half`) |
+| Програмен код 5.6 | [`code_5.6.cpp`](chapter-05-cuda/code_5.6.cpp) | Изчисление с `int8_t` |
+| Програмен код 5.7 | [`code_5.7.cu`](chapter-05-cuda/code_5.7.cu) | Изчисление с DP4A (integer dot-product) |
+
+</details>
+
+---
 
 ## Requirements & Compilation
 To compile and run the examples in this repository, you will need:
