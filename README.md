@@ -20,6 +20,34 @@ The source code and resources are organized by the corresponding chapters in the
 * `chapter-05-cuda/` – **Chapter 5:** Compute Unified Device Architecture (CUDA) *(Глава 5. Compute Unified Device Architecture (CUDA))*
 * `resources/` – Input datasets, auxiliary files, and supplementary materials
 
+## Code Examples
+
+### Chapter 3: OpenMP – Shared Memory Parallelism
+
+| Book Reference | File Name | Description |
+| :--- | :--- | :--- |
+| Code 3.1 | [`code_3.1.c`](chapter-03-openmp/code_3.1.c) | Combining directives, clauses, and functions in OpenMP |
+| Code 3.2 | [`code_3.2.c`](chapter-03-openmp/code_3.2.c) | Divide-and-conquer example: recursive sum with OpenMP tasks |
+| Code 3.3 | [`code_3.3.c`](chapter-03-openmp/code_3.3.c) | Variable scope management |
+
+<details>
+<summary><b>Описание на български (Глава 3. OpenMP – паралелизъм при споделена памет)</b></summary>
+<br>
+
+| Код в книгата | Име на файла | Описание |
+| :--- | :--- | :--- |
+| Програмен код 3.1 | [`code_3.1.c`](chapter-03-openmp/code_3.1.c) | Комбиниране на директиви, клаузи и функции в OpenMP |
+| Програмен код 3.2 | [`code_3.2.c`](chapter-03-openmp/code_3.2.c) | Divide-and-conquer пример: рекурсивна сума с OpenMP tasks |
+| Програмен код 3.3 | [`code_3.3.c`](chapter-03-openmp/code_3.3.c) | Управление на обхвата на променливите |
+
+</details>
+
+### Chapter 4: Message Passing Interface (MPI)
+*(Coming soon / Тук ще бъдат добавени примерите от Глава 4)*
+
+### Chapter 5: Compute Unified Device Architecture (CUDA)
+*(Coming soon / Тук ще бъдат добавени примерите от Глава 5)*
+
 ## Requirements & Compilation
 To compile and run the examples in this repository, you will need:
 * **OpenMP:** A C/C++ compiler with OpenMP support (e.g., `gcc`/`g++`, `clang`, or MSVC)
